@@ -1,11 +1,11 @@
-# GEM AI Analyst Report — 2026-12-14
+# GEM AI Analyst Report — 2026-12-16
 
 **Data as of:** 2026-10-31
 
 ## 1. Current Economic Regime
 - **Regime:** Inflation Shock
-- **Confidence:** 62.4/100
-- **Full probability distribution:** Inflation Shock 38.67%, Disinflation Normal 26.27%, Growth Risk-On 24.95%, Crisis 10.11%
+- **Confidence:** 60.9/100
+- **Full probability distribution:** Inflation Shock 37.38%, Disinflation Normal 26.53%, Growth Risk-On 25.49%, Crisis 10.61%
 - **Historical risk level of this regime:** 50.2/100 (avg volatility 8.04%/mo, 52.1% of months negative across tracked assets, sample confidence: medium)
 
 ## 2. Regime Transition Forecast (forward-looking risk)
@@ -50,12 +50,13 @@
 | TLT | -27.0% | -5.7% | 21.2% | -44.1% | -0.4% | 67.7% |
 
 ## 5. Active Warnings
+- **[HIGH]** master_dataset.parquet's latest row is 2026-10-31 (46 days old). Every other check below is computed from this same stale data — the data ingestion pipeline (data/fetch_macro_data.py) may be failing silently.
 - **[HIGH]** BTC: AVOID (risk-adjusted score -3.8)
 - **[MEDIUM]** TLT: REDUCE (risk-adjusted score -1.38)
 
 ## 6. Indonesia Macro Layer
 - Inflation: nan% YoY (contained)
-- BI rate proxy: 5.17% (cutting)
+- BI rate proxy: 5.2% (cutting)
 - USD/IDR: 17865.0 (weakening over 3m)
 - Trade balance: widening surplus
   - ⚠️ bi_rate is an interbank-rate proxy, not the official BI 7-Day Reverse Repo Rate
