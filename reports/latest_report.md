@@ -1,4 +1,4 @@
-# GEM AI Analyst Report — 2026-12-25
+# GEM AI Analyst Report — 2026-12-26
 
 **Data as of:** 2026-11-30
 
