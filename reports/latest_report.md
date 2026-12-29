@@ -1,11 +1,11 @@
-# GEM AI Analyst Report — 2026-12-28
+# GEM AI Analyst Report — 2026-12-29
 
 **Data as of:** 2026-11-30
 
 ## 1. Current Economic Regime
 - **Regime:** Inflation Shock
-- **Confidence:** 56.2/100
-- **Full probability distribution:** Inflation Shock 37.48%, Disinflation Normal 31.26%, Growth Risk-On 22.2%, Crisis 9.06%
+- **Confidence:** 55.9/100
+- **Full probability distribution:** Inflation Shock 37.25%, Disinflation Normal 31.33%, Growth Risk-On 22.3%, Crisis 9.12%
 - **Historical risk level of this regime:** 50.7/100 (avg volatility 8.04%/mo, 53.1% of months negative across tracked assets, sample confidence: medium)
 
 ## 2. Regime Transition Forecast (forward-looking risk)
